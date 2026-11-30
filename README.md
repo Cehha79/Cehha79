@@ -13,9 +13,9 @@ Praxis im Gesundheitswesen.
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://cehha79.github.io/ki-ai-netz/"><img src="assets/projekt-ki-ai-netz.jpg" alt="KI/AI-Netz: Schichtenplan der KI-Anbieter mit ihren Beziehungen"></a><br>
+      <a href="https://cehha79.github.io/ki-ai-netz/"><img src="assets/projekt-ki-ai-netz.jpg" alt="KI/AI-Netz: Mosaik der Abhängigkeiten in der KI-Branche, jede Firma ein farbiger Stein"></a><br>
       <a href="https://github.com/Cehha79/ki-ai-netz"><b>ki-ai-netz</b></a><br>
-      Nachschlagewerk zur KI-Welt: Anbieter, Modelle, Technik, Wissen, Finanzen und Neuigkeiten. Jede Angabe mit Quelle und Prüfdatum, in Deutsch, Englisch und Türkisch.<br>
+      Wer in der KI-Branche von wem abhängt, als Mosaik in acht Schichten. Dazu Anbieter, Modelle, Technik, Wissen, Finanzen und Neuigkeiten. Jede Angabe mit Quelle und Prüfdatum, in Deutsch, Englisch und Türkisch.<br>
       <sub>Vanilla JS · statisch</sub>
     </td>
     <td width="50%" valign="top">
