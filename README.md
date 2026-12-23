@@ -25,9 +25,17 @@ Praxis im Gesundheitswesen.
       <sub>Vanilla JS · Canvas · statisch</sub>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://cehha79.github.io/mapulace/"><img src="assets/projekt-mapulace.jpg" alt="Mapulace: Globus mit blauen und orangen Punkten, jeder Punkt steht für eine Gruppe von Menschen"></a><br>
+      <a href="https://cehha79.github.io/mapulace/"><b>Mapulace</b></a><br>
+      Wie viele Menschen wo leben, auf Globus und Karte: jeder Punkt steht für eine Gruppe von Menschen, von nahem werden daraus Männchen. Dazu Länder, Geburten und Todesfälle mit Quellen, in Deutsch, Englisch und Türkisch.<br>
+      <sub>Vanilla JS · MapLibre · statisch</sub>
+    </td>
+  </tr>
 </table>
 
-Das sind die öffentlichen Repositories. Der größere Teil meiner Arbeit ist
+Das sind die öffentlichen Websites. Der größere Teil meiner Arbeit ist
 privat: über 25 Projekte, darunter Desktop-Werkzeuge für Verschlüsselung,
 Speicher, Medien, medizinische Bilddaten und Gerätediagnose, eine
 Firmen-Verwaltung und ein Markt-Cockpit mit Live-Kursen.
@@ -88,8 +96,9 @@ experience in healthcare.
 | --- | --- | --- |
 | [ki-ai-netz](https://github.com/Cehha79/ki-ai-netz) | Reference site on the AI world: providers, models, technology, know-how, finance and news. Every figure comes with its source and check date, in German, English and Turkish. | Vanilla JS, static |
 | [netz-atlas](https://github.com/Cehha79/netz-atlas) | How the internet is built: 73 selected submarine cables, landing places, exchanges, technology and documented incidents. Cut a cable and see which countries are affected and which detours remain. Every figure comes with its source and check date, in German, English and Turkish. | Vanilla JS · Canvas · static |
+| [Mapulace](https://cehha79.github.io/mapulace/) | How many people live where, on a globe and a map: each dot stands for a group of people, and up close the dots become little figures. With countries, births and deaths including sources, in German, English and Turkish. | Vanilla JS · MapLibre · static |
 
-These are the public repositories. Most of my work is private: more than 25
+These are the public websites. Most of my work is private: more than 25
 projects, including desktop tools for encryption, storage, media, medical
 imaging and device diagnostics, a business administration app and a market
 cockpit with live prices.
