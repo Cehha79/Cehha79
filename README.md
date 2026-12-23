@@ -21,7 +21,7 @@ Praxis im Gesundheitswesen.
     <td width="50%" valign="top">
       <a href="https://cehha79.github.io/netz-atlas/"><img src="assets/projekt-netz-atlas.jpg" alt="Netz-Atlas: das Lichtnetz, jedes Seekabel in der Farbe seines Meeres"></a><br>
       <a href="https://github.com/Cehha79/netz-atlas"><b>netz-atlas</b></a><br>
-      Nachschlagewerk zum Bau des Internets: Seekabel, Anlandeorte, Knoten, Technik, belegte Störfälle und das Seerecht zum Schutz der Kabel. Jede Angabe mit Quelle und Prüfdatum, in Deutsch, Englisch und Türkisch.<br>
+      Wie das Internet gebaut ist: 73 ausgewählte Seekabel, Anlandeorte, Knoten, Technik und belegte Störfälle. Kapp ein Kabel und sieh, welche Länder es trifft und welche Umwege bleiben. Jede Angabe mit Quelle und Prüfdatum, in Deutsch, Englisch und Türkisch.<br>
       <sub>Vanilla JS · Canvas · statisch</sub>
     </td>
   </tr>
@@ -87,7 +87,7 @@ experience in healthcare.
 | Project | About | Stack |
 | --- | --- | --- |
 | [ki-ai-netz](https://github.com/Cehha79/ki-ai-netz) | Reference site on the AI world: providers, models, technology, know-how, finance and news. Every figure comes with its source and check date, in German, English and Turkish. | Vanilla JS, static |
-| [netz-atlas](https://github.com/Cehha79/netz-atlas) | Reference site on how the internet is built: submarine cables, landing places, exchanges, technology, documented incidents and the law protecting cables. Every figure comes with its source and check date, in German, English and Turkish. | Vanilla JS · Canvas · static |
+| [netz-atlas](https://github.com/Cehha79/netz-atlas) | How the internet is built: 73 selected submarine cables, landing places, exchanges, technology and documented incidents. Cut a cable and see which countries are affected and which detours remain. Every figure comes with its source and check date, in German, English and Turkish. | Vanilla JS · Canvas · static |
 
 These are the public repositories. Most of my work is private: more than 25
 projects, including desktop tools for encryption, storage, media, medical
